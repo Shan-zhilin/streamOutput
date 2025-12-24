@@ -53,8 +53,3 @@ npm start
 | `start` | 开始生成响应 |
 | `message` | 流式内容数据 |
 | `end` | 生成完成 |
-
-## License
-
-MIT
-
